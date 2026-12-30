@@ -3,11 +3,13 @@ About hypercorn-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/hypercorn-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/pgjones/hypercorn
+Home: https://pypi.org/project/hypercorn
 
 Package license: MIT
 
 Summary: A ASGI Server based on Hyper libraries and inspired by Gunicorn.
+
+Development: https://github.com/pgjones/hypercorn
 
 Documentation: https://hypercorn.readthedocs.io/
 
