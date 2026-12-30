@@ -133,7 +133,8 @@ outputs:
     tests:
       - files:
           source:
-            - tests/
+            - tests/**
+            - pyproject.toml
         requirements:
           run:
             - coverage
@@ -147,7 +148,7 @@ outputs:
             - python ${{ python_min }}.*
         script:
           - coverage run --source=hypercorn --branch -m pytest -vv --tb=long --color=yes
-          - coverage report --show-missing --skip-covered --fail-under=69
+          - coverage report --show-missing --skip-covered --fail-under=74
 
 about:
   license: MIT
