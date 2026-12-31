@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.19.1"
+  version: "0.19.2"
   python_min: "3.13"
   python_check_max: "3.15"
 
@@ -12,7 +12,7 @@ recipe:
 
 source:
   url: https://files.pythonhosted.org/packages/source/h/hypercorn/hypercorn-${{ version }}.tar.gz
-  sha256: 5ca390166f96f72e5bf6a8d384a6b0f1053d9aac8862bc49bc5f8f6f8b82c987
+  sha256: b21647f5d29fcf71fbdae3d569174754a23ab2732bdd38a9f5c4c1d1571eebef
 
 build:
   number: 0
